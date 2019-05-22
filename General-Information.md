@@ -13,3 +13,6 @@
 * and you’re not on a Microsoft-first tech stack (debatable)
 * and you don’t have a specific reason to use Google Cloud
 * and you can afford, manage, or negotiate its somewhat higher costs
+
+### EC2 vs. other services: 
+* Most users of AWS are most familiar with [EC2](#ec2), AWS’ flagship virtual server product, and possibly a few others like S3 and CLBs. But AWS products now extend far beyond basic IaaS, and often companies do not properly understand or appreciate all the many AWS services and how they can be applied, due to the [sharply growing](#which-services-to-use) number of services, their novelty and complexity, branding confusion, and fear of ⛓lock-in to proprietary AWS technology. Although a bit daunting, it’s important for technical decision-makers in companies to understand the breadth of the AWS services and make informed decisions. 
