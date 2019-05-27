@@ -4,4 +4,4 @@
 "Identity management" comes under the umbrella of IT security.
 * AWS Identity and Access Management (IAM) is a web service that helps you securely control access to AWS resources. You use IAM to control who is authenticated (signed in) and authorized (has permissions) to use resources
 ### **What are the important components of IAM?** 
-* An IAM Framework can be divided into four major areas: Authentication, Authorization, User Management and Central User Repository. The IAM components are grouped under these four areas.
+* An IAM Framework can be divided into four major areas: **Authentication, Authorization, User Management and Central User Repository**. The IAM components are grouped under these four areas.
