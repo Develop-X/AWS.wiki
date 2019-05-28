@@ -5,21 +5,19 @@
 
  [Which Services to Use](Which-Services-to-Use)	
 
-# Test Design	
- [Interfaces](Interfaces)	
+## Learning and Career Development
+### [Certifications](Certifications)	 	
 
- [XML specification](XML-specification)	
+## Must-know infrastructure	
+ [IAM](IAM)	
+ 
+ ### [EC2](EC2)	
 
- [Test_create tool](Test_create-tool)	
+ [AMIs](AMIs)	
 
-# Running a test	
- [Local test](Local-test)	
+ [Load Balancers](Load-Balancers)	
 
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
+ [AMIs](AMIs)
 
 # Other	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
