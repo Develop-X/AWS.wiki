@@ -5,7 +5,7 @@
 
  [Which Services to Use](Which-Services-to-Use)	
 
-## Learning & Development
+## Learning 
 ### [Certifications](Certifications)	 	
 
 ## Must-know infrastructure	
