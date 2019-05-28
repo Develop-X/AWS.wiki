@@ -8,7 +8,7 @@
 ## Learning 
 ### [Certifications](Certifications)	 	
 
-## Must-know infrastructure	
+## Must-know
  [IAM](IAM)	
  
  ### [EC2](EC2)	
