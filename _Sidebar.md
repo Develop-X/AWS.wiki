@@ -8,16 +8,20 @@
 ## Learning 
 ### [Certifications](Certifications)	 	
 
-## Must-know
+## Must know infrastructure* 
  [IAM](IAM)	
  
- ### [EC2](EC2)	
+ [EC2](EC2)	
 
- [AMIs](AMIs)	
+ * [AMIs](AMIs)	
 
- [Load Balancers](Load-Balancers)	
+ * [Load Balancers](Load-Balancers)	
 
- [AMIs](AMIs)
+ * [Autoscaling](Autoscaling)
+
+ * [EBS](EBS)
+
+ * [Elastic IPs](Elastic-IPs)
 
 # Other	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
