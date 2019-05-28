@@ -1,7 +1,7 @@
 # Overview
 ### [Home](home)	 
 
- [Examples](Examples)	
+ [General Information](General Information)	
 
  [Features](Features)	
 
