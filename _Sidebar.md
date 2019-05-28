@@ -8,7 +8,7 @@
 ## Learning 
 ### [Certifications](Certifications)	 	
 
-## Must know infrastructure* 
+## Must know infrastructure 
  [IAM](IAM)	
  
  [EC2](EC2)	
@@ -22,8 +22,22 @@
  * [EBS](EBS)
 
  * [Elastic IPs](Elastic-IPs)
+  
+ [S3](S3)
 
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
+ [Route 53](Route-53)	
+ 
+ [VPC](VPC)	
 
- [Troubleshooting](Troubleshooting)
+ [CloudFront](CloudFront)	
+ 
+ [CloudWatch](CloudWatch)	
+
+# Managed services
+ [RDS](RDS)	
+
+ [EMR](EMR)
+
+ [Elasticsearch](Elasticsearch)	
+
+ [ElastiCache](ElastiCache)
