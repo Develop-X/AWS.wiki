@@ -1,7 +1,7 @@
 # Overview
 ### [Home](home)	 
 
- [General Information](General Information)	
+ [General Information](General_Information)	
 
  [Features](Features)	
 
